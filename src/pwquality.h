@@ -43,6 +43,10 @@ extern "C" {
 
 #define PWQ_MAX_ERROR_MESSAGE_LEN  256
 
+/* Upper bound on password length.  This bounds the work done by
+ * distance() and rejects pathological inputs early. */
+#define PWQ_MAX_PASSWORD_LENGTH 1024
+
 #define PWQ_ERROR_SUCCESS                        0 /* implicit, not used in the library code */
 #define PWQ_ERROR_FATAL_FAILURE                 -1
 #define PWQ_ERROR_INTEGER                       -2
@@ -74,6 +78,7 @@ extern "C" {
 #define PWQ_ERROR_BAD_WORDS                    -28
 #define PWQ_ERROR_MAX_SEQUENCE                 -29
 #define PWQ_ERROR_DISALLOWED_CLASS             -30
+#define PWQ_ERROR_INPUT_TOO_LONG               -31
 
 typedef struct pwquality_settings pwquality_settings_t;
 
