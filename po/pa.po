@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: http://fedorahosted.org/libpwquality\n"
-"POT-Creation-Date: 2022-11-18 11:22+0100\n"
+"POT-Creation-Date: 2026-12-02 10:58+0100\n"
 "PO-Revision-Date: 2017-05-26 08:59+0000\n"
 "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
 "Language-Team: Panjabi (Punjabi) (http://www.transifex.com/projects/p/"
@@ -23,32 +23,39 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Zanata 4.6.2\n"
 
-#: src/pam_pwquality.c:244
+#: src/pam_pwquality.c:258
 #, c-format
 msgid "BAD PASSWORD: %s"
 msgstr "ਮਾੜਾ ਗੁਪਤ-ਸ਼ਬਦ: %s"
+
+#: src/pam_pwquality.c:262
+#, c-format
+msgid ""
+"WARNING: Weak password: %s\n"
+"Password quality requirements are not enforced."
+msgstr ""
 
 #: src/pwscore.c:22
 #, c-format
 msgid "Usage: %s [user]\n"
 msgstr "ਵਰਤੋਂ: %s [user]\n"
 
-#: src/pwscore.c:23
+#: src/pwscore.c:28
 #, c-format
 msgid ""
 "       The command reads the password to be scored from the standard input.\n"
 msgstr "ਕਮਾਂਡ ਪ੍ਰਮਾਣਿਤ ਇਨਪੁਟ ਤੋਂ ਭਰਿਆ ਜਾਣ ਵਾਲਾ ਗੁਪਤ-ਸ਼ਬਦ ਪੜ੍ਹਦੀ ਹੈ।\n"
 
-#: src/pwscore.c:53 src/pwscore.c:61 src/pwscore.c:67
+#: src/pwscore.c:58 src/pwscore.c:66 src/pwscore.c:72
 #, c-format
 msgid "Error: %s\n"
 msgstr "ਗਲਤੀ: %s\n"
 
-#: src/pwscore.c:53
+#: src/pwscore.c:58
 msgid "Could not obtain the password to be scored"
 msgstr "ਭਰਿਆ ਜਾਣ ਵਾਲਾ ਗੁਪਤ-ਸ਼ਬਦ ਪ੍ਰਾਪਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ"
 
-#: src/pwscore.c:75
+#: src/pwscore.c:80
 #, c-format
 msgid ""
 "Password quality check failed:\n"
@@ -250,7 +257,22 @@ msgstr "ਸੰਰਚਨਾ ਫ਼ਾਈਲ ਗਲਤ ਬਣਤਰ ਵਾਲੀ �
 msgid "Fatal failure"
 msgstr "ਘਾਤਕ ਅਸਫਲਤਾ"
 
-#: src/error.c:153
+#: src/error.c:154
+#, c-format
+msgid "The %s class of characters is not allowed"
+msgstr ""
+
+#: src/error.c:158
+#, fuzzy
+msgid "The password contains disallowed character class"
+msgstr "ਗੁਪਤ-ਸ਼ਬਦ ਵਿੱਚ %ld ਅੱਖਰ ਵਰਗਾਂ ਨਾਲੋਂ ਘੱਟ ਸ਼ਾਨਿਲ ਹਨ"
+
+#: src/error.c:160
+#, fuzzy
+msgid "The password is too long"
+msgstr "ਗੁਪਤ-ਸ਼ਬਦ ਬਹੁਤ ਹੀ ਛੋਟਾ ਹੈ"
+
+#: src/error.c:162
 msgid "Unknown error"
 msgstr "ਅਣਜਾਣੀ ਗਲਤੀ"
 

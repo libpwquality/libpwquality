@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PWQuality library\n"
 "Report-Msgid-Bugs-To: http://fedorahosted.org/libpwquality\n"
-"POT-Creation-Date: 2022-11-18 11:22+0100\n"
+"POT-Creation-Date: 2026-12-02 10:58+0100\n"
 "PO-Revision-Date: 2020-01-04 18:49+0000\n"
 "Last-Translator: Tomáš Mráz <tmraz@redhat.com>\n"
 "Language-Team: Czech <https://translate.stg.fedoraproject.org/projects/"
@@ -23,32 +23,39 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Weblate 3.9.1\n"
 
-#: src/pam_pwquality.c:244
+#: src/pam_pwquality.c:258
 #, c-format
 msgid "BAD PASSWORD: %s"
 msgstr "ŠPATNÉ HESLO: %s"
+
+#: src/pam_pwquality.c:262
+#, c-format
+msgid ""
+"WARNING: Weak password: %s\n"
+"Password quality requirements are not enforced."
+msgstr ""
 
 #: src/pwscore.c:22
 #, c-format
 msgid "Usage: %s [user]\n"
 msgstr "Použití: %s [uživatel]\n"
 
-#: src/pwscore.c:23
+#: src/pwscore.c:28
 #, c-format
 msgid ""
 "       The command reads the password to be scored from the standard input.\n"
 msgstr "       Příkaz čte hodnocené heslo ze standardního vstupu.\n"
 
-#: src/pwscore.c:53 src/pwscore.c:61 src/pwscore.c:67
+#: src/pwscore.c:58 src/pwscore.c:66 src/pwscore.c:72
 #, c-format
 msgid "Error: %s\n"
 msgstr "Chyba: %s\n"
 
-#: src/pwscore.c:53
+#: src/pwscore.c:58
 msgid "Could not obtain the password to be scored"
 msgstr "Nepodařilo se získat heslo k ohodnocení"
 
-#: src/pwscore.c:75
+#: src/pwscore.c:80
 #, c-format
 msgid ""
 "Password quality check failed:\n"
@@ -253,6 +260,21 @@ msgstr "Konfigurační soubor je poškozen"
 msgid "Fatal failure"
 msgstr "Fatální chyba"
 
-#: src/error.c:153
+#: src/error.c:154
+#, c-format
+msgid "The %s class of characters is not allowed"
+msgstr ""
+
+#: src/error.c:158
+#, fuzzy
+msgid "The password contains disallowed character class"
+msgstr "Heslo má méně než %ld různých druhů znaků"
+
+#: src/error.c:160
+#, fuzzy
+msgid "The password is too long"
+msgstr "Heslo je příliš krátké"
+
+#: src/error.c:162
 msgid "Unknown error"
 msgstr "Neznámá chyba"

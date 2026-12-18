@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: http://fedorahosted.org/libpwquality\n"
-"POT-Creation-Date: 2022-11-18 11:22+0100\n"
+"POT-Creation-Date: 2026-12-02 10:58+0100\n"
 "PO-Revision-Date: 2026-07-15 12:17+0000\n"
 "Last-Translator: Andrei Stepanov <adem4ik@gmail.com>\n"
 "Language-Team: Russian <https://translate.fedoraproject.org/projects/"
@@ -27,32 +27,39 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.7.1\n"
 
-#: src/pam_pwquality.c:244
+#: src/pam_pwquality.c:258
 #, c-format
 msgid "BAD PASSWORD: %s"
 msgstr "НЕУДАЧНЫЙ ПАРОЛЬ: %s"
+
+#: src/pam_pwquality.c:262
+#, c-format
+msgid ""
+"WARNING: Weak password: %s\n"
+"Password quality requirements are not enforced."
+msgstr ""
 
 #: src/pwscore.c:22
 #, c-format
 msgid "Usage: %s [user]\n"
 msgstr "Использование: %s [пользователь]\n"
 
-#: src/pwscore.c:23
+#: src/pwscore.c:28
 #, c-format
 msgid ""
 "       The command reads the password to be scored from the standard input.\n"
 msgstr "       Команда проверяет качество введенного пароля.\n"
 
-#: src/pwscore.c:53 src/pwscore.c:61 src/pwscore.c:67
+#: src/pwscore.c:58 src/pwscore.c:66 src/pwscore.c:72
 #, c-format
 msgid "Error: %s\n"
 msgstr "Ошибка: %s\n"
 
-#: src/pwscore.c:53
+#: src/pwscore.c:58
 msgid "Could not obtain the password to be scored"
 msgstr "Не удалось получить пароль для проверки"
 
-#: src/pwscore.c:75
+#: src/pwscore.c:80
 #, c-format
 msgid ""
 "Password quality check failed:\n"
@@ -256,7 +263,22 @@ msgstr "Файл конфигурации деформирован"
 msgid "Fatal failure"
 msgstr "Фатальная ошибка"
 
-#: src/error.c:153
+#: src/error.c:154
+#, c-format
+msgid "The %s class of characters is not allowed"
+msgstr ""
+
+#: src/error.c:158
+#, fuzzy
+msgid "The password contains disallowed character class"
+msgstr "Пароль содержит слишком меньше чем %ld символов различного типа"
+
+#: src/error.c:160
+#, fuzzy
+msgid "The password is too long"
+msgstr "Пароль слишком короткий"
+
+#: src/error.c:162
 msgid "Unknown error"
 msgstr "Неизвестная ошибка"
 

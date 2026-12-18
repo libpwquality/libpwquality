@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PWQuality library\n"
 "Report-Msgid-Bugs-To: http://fedorahosted.org/libpwquality\n"
-"POT-Creation-Date: 2022-11-18 11:22+0100\n"
+"POT-Creation-Date: 2026-12-02 10:58+0100\n"
 "PO-Revision-Date: 2020-10-14 09:30+0000\n"
 "Last-Translator: Göran Uddeborg <goeran@uddeborg.se>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/"
@@ -23,33 +23,40 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 4.2.2\n"
 
-#: src/pam_pwquality.c:244
+#: src/pam_pwquality.c:258
 #, c-format
 msgid "BAD PASSWORD: %s"
 msgstr "DÅLIGT LÖSENORD: %s"
+
+#: src/pam_pwquality.c:262
+#, c-format
+msgid ""
+"WARNING: Weak password: %s\n"
+"Password quality requirements are not enforced."
+msgstr ""
 
 #: src/pwscore.c:22
 #, c-format
 msgid "Usage: %s [user]\n"
 msgstr "Användning: %s [användare]\n"
 
-#: src/pwscore.c:23
+#: src/pwscore.c:28
 #, c-format
 msgid ""
 "       The command reads the password to be scored from the standard input.\n"
 msgstr ""
 "       Kommandot läser från standard in lösenordet som skall ges poäng.\n"
 
-#: src/pwscore.c:53 src/pwscore.c:61 src/pwscore.c:67
+#: src/pwscore.c:58 src/pwscore.c:66 src/pwscore.c:72
 #, c-format
 msgid "Error: %s\n"
 msgstr "Fel: %s\n"
 
-#: src/pwscore.c:53
+#: src/pwscore.c:58
 msgid "Could not obtain the password to be scored"
 msgstr "Kunde inte få tag i lösenordet att poängsätta"
 
-#: src/pwscore.c:75
+#: src/pwscore.c:80
 #, c-format
 msgid ""
 "Password quality check failed:\n"
@@ -256,7 +263,22 @@ msgstr "Konfigurationsfilen är felformaterad"
 msgid "Fatal failure"
 msgstr "Ödesdigert fel"
 
-#: src/error.c:153
+#: src/error.c:154
+#, c-format
+msgid "The %s class of characters is not allowed"
+msgstr ""
+
+#: src/error.c:158
+#, fuzzy
+msgid "The password contains disallowed character class"
+msgstr "Lösenordet innehåller färre än %ld teckenklasser"
+
+#: src/error.c:160
+#, fuzzy
+msgid "The password is too long"
+msgstr "Lösenordet är för kort"
+
+#: src/error.c:162
 msgid "Unknown error"
 msgstr "Okänt fel"
 

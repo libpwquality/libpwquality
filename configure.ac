@@ -1,8 +1,8 @@
 dnl Process this file with autoconf to produce a configure script.
-AC_INIT([libpwquality], [1.4.5])
+AC_INIT([libpwquality],[1.5.0])
 AC_CONFIG_HEADERS([config.h])
 AM_INIT_AUTOMAKE([dist-bzip2 no-dist-gzip -Wall])
-AC_PREREQ(2.61)
+AC_PREREQ([2.72])
 AC_CONFIG_MACRO_DIR([m4])
 AC_CANONICAL_HOST
 
@@ -30,7 +30,7 @@ AM_PROG_AR
 AC_PROG_CC
 AC_PROG_INSTALL
 AC_PROG_LN_S
-AC_PROG_LIBTOOL
+LT_INIT
 
 AC_CHECK_FUNCS(
 explicit_bzero
@@ -81,8 +81,7 @@ case "${host}" in
 esac
 
 AC_ARG_ENABLE([ld-version-script],
-              AC_HELP_STRING([--enable-ld-version-script],
-                             [enable/disable use of linker version script.
+              AS_HELP_STRING([--enable-ld-version-script],[enable/disable use of linker version script.
                               (default is system dependent)]),
               [have_ld_version_script=$enableval],
               [ : ] )
@@ -129,8 +128,7 @@ AC_ARG_WITH(sconfigdir,
 AC_SUBST(SCONFIGDIR)
 
 AC_ARG_ENABLE([python-bindings],
-              AC_HELP_STRING([--enable-python-bindings],
-                             [enable Python bindings (default: yes)]),
+              AS_HELP_STRING([--enable-python-bindings],[enable Python bindings (default: yes)]),
               [enable_python_bindings=$enableval],
               enable_python_bindings=yes)
 AM_CONDITIONAL(BUILD_PYTHON_BINDINGS, test x"$enable_python_bindings" = xyes)

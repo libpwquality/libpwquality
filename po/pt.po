@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PWQuality library\n"
 "Report-Msgid-Bugs-To: http://fedorahosted.org/libpwquality\n"
-"POT-Creation-Date: 2022-11-18 11:22+0100\n"
+"POT-Creation-Date: 2026-12-02 10:58+0100\n"
 "PO-Revision-Date: 2021-02-12 22:40+0000\n"
 "Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>\n"
 "Language-Team: Portuguese <https://translate.fedoraproject.org/projects/"
@@ -25,17 +25,24 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Weblate 4.4.2\n"
 
-#: src/pam_pwquality.c:244
+#: src/pam_pwquality.c:258
 #, c-format
 msgid "BAD PASSWORD: %s"
 msgstr "MÁ SENHA: %s"
+
+#: src/pam_pwquality.c:262
+#, c-format
+msgid ""
+"WARNING: Weak password: %s\n"
+"Password quality requirements are not enforced."
+msgstr ""
 
 #: src/pwscore.c:22
 #, c-format
 msgid "Usage: %s [user]\n"
 msgstr "Utilização: %s [utilizador]\n"
 
-#: src/pwscore.c:23
+#: src/pwscore.c:28
 #, c-format
 msgid ""
 "       The command reads the password to be scored from the standard input.\n"
@@ -43,16 +50,16 @@ msgstr ""
 "       O comando lê a senha a ser pontuada a partir da entrada de dados por "
 "omissão.\n"
 
-#: src/pwscore.c:53 src/pwscore.c:61 src/pwscore.c:67
+#: src/pwscore.c:58 src/pwscore.c:66 src/pwscore.c:72
 #, c-format
 msgid "Error: %s\n"
 msgstr "Erro: %s\n"
 
-#: src/pwscore.c:53
+#: src/pwscore.c:58
 msgid "Could not obtain the password to be scored"
 msgstr "Não foi possível obter a senha para ser pontuada"
 
-#: src/pwscore.c:75
+#: src/pwscore.c:80
 #, c-format
 msgid ""
 "Password quality check failed:\n"
@@ -259,7 +266,22 @@ msgstr "O ficheiro de configuração está mal formatado"
 msgid "Fatal failure"
 msgstr "Falha fatal"
 
-#: src/error.c:153
+#: src/error.c:154
+#, c-format
+msgid "The %s class of characters is not allowed"
+msgstr ""
+
+#: src/error.c:158
+#, fuzzy
+msgid "The password contains disallowed character class"
+msgstr "A senha contém menos de %ld classes de caracteres"
+
+#: src/error.c:160
+#, fuzzy
+msgid "The password is too long"
+msgstr "A senha é muito pequena"
+
+#: src/error.c:162
 msgid "Unknown error"
 msgstr "Erro desconhecido"
 
