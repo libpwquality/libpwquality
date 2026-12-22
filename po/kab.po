@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: libpwquality 1.4.5\n"
 "Report-Msgid-Bugs-To: http://fedorahosted.org/libpwquality\n"
 "POT-Creation-Date: 2022-11-18 11:22+0100\n"
-"PO-Revision-Date: 2026-09-17 11:17+0000\n"
+"PO-Revision-Date: 2026-12-22 11:07+0000\n"
 "Last-Translator: ButterflyOfFire "
 "<butterflyoffire@users.noreply.translate.fedoraproject.org>\n"
 "Language-Team: Kabyle <https://translate.fedoraproject.org/projects/"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.9.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: src/pam_pwquality.c:244
 #, c-format
@@ -139,7 +139,7 @@ msgstr ""
 #: src/error.c:76
 #, c-format
 msgid "The password is shorter than %ld characters"
-msgstr ""
+msgstr "Awal n uɛeddi ur yewwiḍ ara %ld n yisekkilen"
 
 #: src/error.c:79
 msgid "The password is too short"
