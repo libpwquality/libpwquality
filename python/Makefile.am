@@ -14,7 +14,7 @@ all-local:
 	CFLAGS="${CFLAGS} -fno-strict-aliasing" @PYTHONBINARY@ -P -mbuild --no-isolation --wheel --outdir py$(PYTHONREV)
 
 install-exec-local:
-	CFLAGS="${CFLAGS} -fno-strict-aliasing" @PYTHONBINARY@ -minstaller py$(PYTHONREV)/*.whl --destdir ${DESTDIR} --prefix=${prefix}
+	CFLAGS="${CFLAGS} -fno-strict-aliasing" @PYTHONBINARY@ -minstaller py$(PYTHONREV)/*.whl $${DESTDIR:+--destdir "$${DESTDIR}"} --prefix=${prefix}
 
 clean-local:
 	rm -rf py$(PYTHONREV)
